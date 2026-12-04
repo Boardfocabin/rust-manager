@@ -32,7 +32,7 @@ Most setups never need elevation. Reach for run as administrator only if the app
 
 ## What it avoids
 
-Nothing here aims to replace a full modding suite. The point is the opposite: a narrow panel that does a handful of jobs and stays documented.
+Nothing here aims to replace a full modding setup. The point is the opposite: a narrow panel that does a handful of jobs and stays documented.
 
 - **Offline first.** Settings live next to the app; nothing is uploaded.
 - **Local data.** Entries never leave the machine.
