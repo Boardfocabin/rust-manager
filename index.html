@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en" class="layout-center">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rust Manager — Server Config, Plugins and Wipes</title>
+  <meta name="description" content="A rust manager for server owners: edit settings, launch parameters, plugin lists and wipe schedules, with a dated snapshot for every world you run.">
+  <meta name="keywords" content="rust manager, rust server config editor, rust launch parameters, rust plugin list manager, rust wipe schedule tool, rust server profiles, rust server settings editor">
+  <meta name="author" content="Rust Server Config Manager">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f5f0e6">
+  <link rel="canonical" href="https://boardfocabin.github.io/rust-manager/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rust Server Config Manager">
+  <meta property="og:title" content="Rust Manager — Server Config, Plugins and Wipes">
+  <meta property="og:description" content="A rust manager for server owners: edit settings, launch parameters, plugin lists and wipe schedules, with a dated snapshot for every world you run.">
+  <meta property="og:url" content="https://boardfocabin.github.io/rust-manager/">
+  <meta property="og:image" content="https://boardfocabin.github.io/rust-manager/assets/hero.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rust Manager — Server Config, Plugins and Wipes">
+  <meta name="twitter:description" content="A rust manager for server owners: edit settings, launch parameters, plugin lists and wipe schedules, with a dated snapshot for every world you run.">
+  <meta name="twitter:image" content="https://boardfocabin.github.io/rust-manager/assets/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Rust Server Config Manager", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.0.0", "description": "A rust manager for server owners: edit settings, launch parameters, plugin lists and wipe schedules, with a dated snapshot for every world you run.", "url": "https://boardfocabin.github.io/rust-manager/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Server config editor", "Launch parameters", "Plugin list", "Wipe schedule", "Config snapshots", "Separate server profiles"]}</script>
+</head>
+<body class="layout-center">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#"><span class="brand-mark">RS</span>Rust Server Config Manager</a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#faq">Answers</a>
+        <a href="#how">Setup</a>
+        <a href="#features">Options</a>
+        <a href="#safety">Fair use</a>
+      </nav>
+      <a class="btn primary" href="#download">Get the file</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Offline Toolkit for Windows</p>
+        <h1>Rust Server Config Manager for Settings, Plugins and Wipes</h1>
+        <p class="tagline">One profile per world: settings, startup arguments, plugin order and the next wipe date.</p>
+        <p class="lede">A rust manager built for people who actually run a Rust world: it lays out server settings, launch parameters, plugin lists and wipe schedules as editable screens. Each world keeps its own profile and a dated snapshot you can compare against before the next forced wipe.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#download">Download build</a>
+          <a class="btn ghost" href="#features">Look at the tools</a>
+        </div>
+        <ul class="chips"><li>Server config editor</li>
+<li>Launch parameters</li>
+<li>Plugin load order</li>
+<li>Wipe calendar and snapshots</li></ul>
+      </div>
+      <aside class="hero-board" aria-label="What the panel covers">
+        <div class="hb-top">
+          <span class="hb-name">Rust Server Config Manager</span>
+          <span class="hb-ver">Version 1.0.0</span>
+        </div>
+        <ul class="hb-list">
+          <li><b>Server config editor</b><span>Set max players, world size, seed, gather rate, decay scale and save interval as labelled fields, then review every changed value before anything is applied to your server.</span></li>          <li><b>Launch parameters</b><span>Startup arguments sit in the same profile as your settings: tick interval, RCON port, save cadence and world flags, each with a plain-language note explaining what it changes.</span></li>          <li><b>Plugin list</b><span>Keep plugins in load order with version and an on/off toggle per entry, so you can test a short list on a staging profile before it reaches the live world.</span></li>
+        </ul>
+        <div class="hb-foot"><span>Windows 10 / 11</span><span>Built for rust manager</span></div>
+      </aside>
+    </section>
+
+    <section class="wrap download" id="download" aria-labelledby="download-title">
+      <div class="dl-copy">
+        <p class="eyebrow">Distribution</p>
+        <h2 id="download-title">Grab the Rust Server Config Manager build</h2>
+        <p>Grab the Windows build, add the Rust server you administer, and your settings, plugins and wipe dates are ready to edit. Each release lists what changed in the editor and the snapshot screens. Expect the 1.0.0 package - one archive, nothing extra.</p>
+        <dl class="facts">
+          <div><dt>Revision</dt><dd>1.0.0</dd></div>
+          <div><dt>Platform</dt><dd>Windows 10 / 11</dd></div>
+          <div><dt>Mode</dt><dd>Single-player only</dd></div>
+          <div><dt>Channel</dt><dd>Release</dd></div>
+        </dl>
+        <p class="fine">Run as administrator the first time to seed the settings directory. Later launches work unprivileged. Avoid read-only folders like Program Files. Windows 10 or 11, 64-bit.</p>
+      </div>
+      <div class="dl-card">
+        <div class="pw-row">
+          <span class="pw-label">Password</span>
+          <code id="pw">github</code>
+          <button class="copy" id="copyPw" type="button" aria-label="Copy the access code">Duplicate</button>
+        </div>
+        <div class="progress" id="dlProg" hidden>
+          <div class="bar"><i id="dlFill"></i></div>
+          <span id="dlPct" aria-live="polite">0%</span>
+        </div>
+        <button class="dl-btn" id="dlBtn" type="button">
+          <span class="dl-label">Download build</span>
+          <span class="size">v1.0.0</span>
+        </button>
+        <p class="dl-note">Single archive, no installer bundle. Browsers sometimes hide the keep button behind a warning.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <h2 id="faq-title">Questions, answered plainly</h2>
+        <p>The usual questions, kept short.</p>
+      </div>
+      <div class="faq-grid">
+        <details class="reveal">
+          <summary>Does this rust manager change the game itself?</summary>
+          <p>No. It edits the dedicated server settings, launch arguments, plugin list and wipe dates that you already control. Players connect to the same Rust server; only the values you apply change.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can I keep more than one Rust world in it?</summary>
+          <p>Yes. Each profile stores its own settings, arguments, plugins and wipe calendar, so a vanilla PvP server and a small PvE test world stay apart. Switching profiles takes two clicks.</p>
+        </details>
+        <details class="reveal">
+          <summary>What is inside a config snapshot?</summary>
+          <p>A snapshot holds the settings, launch parameters and plugin list of one world at one moment, tagged with the date. Compare two snapshots to see exactly which value moved before you restore.</p>
+        </details>
+        <details class="reveal">
+          <summary>How does the wipe schedule handle forced wipes?</summary>
+          <p>Mark the monthly forced wipe and the next date appears on the profile card. You can add your own map and blueprint wipes between those dates, with a note for the announcement.</p>
+        </details>
+        <details class="reveal">
+          <summary>Will my plugin load order carry over?</summary>
+          <p>The plugin list keeps order, version and an enable toggle per entry. Copy the order into your server when you apply, or keep a staging profile to test a shorter list first.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can I edit a server that is already running?</summary>
+          <p>You can prepare every value while the world is live; changes reach the server when you apply them and restart. Take a snapshot first so the previous state is one click away.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section" id="how" aria-labelledby="how-title">
+      <div class="section-head">
+        <h2 id="how-title">What happens after you download</h2>
+        <p>Extract, launch, configure - that is the complete setup.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="n">01</span>
+          <h3>Add the server you run</h3>
+          <p>Create a profile, give it the world name and seed, and point it at the Rust server you administer. Nothing is written until you press apply.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">02</span>
+          <h3>Edit settings, arguments and plugins</h3>
+          <p>Work through the config screen field by field, then paste your launch arguments and set the plugin load order. Changed rows are marked so a review takes a minute.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">03</span>
+          <h3>Snapshot before the wipe</h3>
+          <p>Take a named snapshot before each forced wipe, schedule the map and blueprint dates, and restore the earlier state if a new setting misbehaves after the restart.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="features" aria-labelledby="features-title">
+      <div class="section-head">
+        <h2 id="features-title">What lives inside the panel</h2>
+        <p>Nothing here needs an account, a key or a second program.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature reveal" data-feature="01">
+          <span class="num">01</span>
+          <h3>Server config editor</h3>
+          <p>Set max players, world size, seed, gather rate, decay scale and save interval as labelled fields, then review every changed value before anything is applied to your server.</p>
+        </article>
+        <article class="feature reveal" data-feature="02">
+          <span class="num">02</span>
+          <h3>Launch parameters</h3>
+          <p>Startup arguments sit in the same profile as your settings: tick interval, RCON port, save cadence and world flags, each with a plain-language note explaining what it changes.</p>
+        </article>
+        <article class="feature reveal" data-feature="03">
+          <span class="num">03</span>
+          <h3>Plugin list</h3>
+          <p>Keep plugins in load order with version and an on/off toggle per entry, so you can test a short list on a staging profile before it reaches the live world.</p>
+        </article>
+        <article class="feature reveal" data-feature="04">
+          <span class="num">04</span>
+          <h3>Wipe schedule</h3>
+          <p>Record map wipes and blueprint wipes separately, mark the monthly forced wipe, and see the next date on the profile card so the announcement goes out before players ask.</p>
+        </article>
+        <article class="feature reveal" data-feature="05">
+          <span class="num">05</span>
+          <h3>Config snapshots</h3>
+          <p>Every world keeps dated snapshots of its settings, parameters and plugin list; open two of them side by side to see which value changed and roll back a bad edit.</p>
+        </article>
+        <article class="feature reveal" data-feature="06">
+          <span class="num">06</span>
+          <h3>Separate server profiles</h3>
+          <p>Run a vanilla PvP world and a small PvE build as separate profiles, each with its own settings, plugin list and wipe calendar, and switch between them in two clicks.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="safety" aria-labelledby="safety-title">
+      <div class="safety">
+        <div>
+          <p class="eyebrow">Usage scope</p>
+          <h2 id="safety-title">Boundaries of use</h2>
+          <p class="note">The tool has no network role, and that is on purpose.</p>
+        </div>
+        <ul>
+          <li>Run it only against servers you own or administer; it edits the settings you already control, nothing else.</li>
+          <li>Snapshots are your own copies of your own configuration — keep them until a wipe has gone smoothly.</li>
+          <li>Check each change against the official Rust server documentation before a live restart, especially decay and gather rates.</li>
+          <li>Announce map and blueprint wipes to players ahead of time; a scheduled date is a promise, not a surprise.</li>
+          <li>The tool never touches player inventories, combat or loot tables; it only writes the server settings you review.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><span class="brand-mark">RS</span>Rust Server Config Manager</div>
+          <p style="margin-top:10px;max-width:44ch">Edit Rust settings, plugins and wipe dates per world. A standalone utility, not tied to any publisher.</p>
+        </div>
+        <div class="foot-meta">
+          Version 1.0.0 · 2026<br>
+          MIT licensed · no analytics
+        </div>
+      </div>
+      <p class="keywords">Related searches: rust manager, rust server config editor, rust launch parameters, rust plugin list manager, rust wipe schedule tool, rust server profiles, rust server settings editor, rust, rust-server, rust-manager, server-config, launch-parameters, plugin-list, wipe-schedule, config-snapshots</p>
+      <p style="margin-top:14px;font-size:.74rem">No endorsement is implied. Publisher and game names are trademarks of their respective holders.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

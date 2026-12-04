@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Rust Server Config Manager banner">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#f5f0e6"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#wash)"/>
+<circle cx="1010" cy="160" r="300" fill="#4a7a63" fill-opacity=".10"/>
+<circle cx="1130" cy="500" r="190" fill="#8d6b7d" fill-opacity=".12"/>
+<rect x="96" y="118" width="64" height="5" rx="2.5" fill="#4a7a63"/>
+<text x="96" y="251" fill="#221d16" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Rust Server</text><text x="96" y="349" fill="#221d16" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Config Manager</text>
+<text x="96" y="415" fill="#6b6156" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="24">Edit Rust settings, plugins and wipe dates per world</text>
+<text x="96" y="548" fill="#6b6156" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="17" letter-spacing=".4">Version 1.0.0  ·  Windows</text>
+</svg>
