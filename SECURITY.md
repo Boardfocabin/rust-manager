@@ -1,6 +1,6 @@
 # Security
 
-Rust Server Config Manager is a local, offline utility. It does not collect analytics and does not
+Rust Manager is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting
