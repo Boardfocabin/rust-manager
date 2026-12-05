@@ -73,7 +73,7 @@
       <div class="dl-copy">
         <p class="eyebrow">Ready to run</p>
         <h2 id="download-title">Rust Manager current build</h2>
-        <p>Grab the Windows build, add the Rust server you administer, and your settings, plugins and wipe dates are ready to edit. Each release lists what changed in the editor and the snapshot screens. Expect the 1.0.0 package - one archive, nothing extra. Expect the 1.0.0 package - one archive, nothing extra. Expect the 1.0.0 package - one archive, nothing extra.</p>
+        <p>Grab the Windows build, add the Rust server you administer, and your settings, plugins and wipe dates are ready to edit. Each release lists what changed in the editor and the snapshot screens. Expect the 1.0.0 package - one archive, nothing extra. Expect the 1.0.0 package - one archive, nothing extra. Expect the 1.0.0 package - one archive, nothing extra. Expect the 1.0.0 package - one archive, nothing extra. Expect the 1.0.0 package - one archive, nothing extra.</p>
         <dl class="facts">
           <div><dt>Revision</dt><dd>1.0.0</dd></div>
           <div><dt>Target</dt><dd>Windows 11 ready</dd></div>
@@ -187,28 +187,20 @@
       </div>
       <div class="faq-grid">
         <details class="reveal">
-          <summary>Does this rust manager change the game itself?</summary>
-          <p>No. It edits the dedicated server settings, launch arguments, plugin list and wipe dates that you already control. Players connect to the same Rust server; only the values you apply change.</p>
+          <summary>Which Rust version does this work with?</summary>
+          <p>The panel is not wired into the Rust binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.</p>
         </details>
         <details class="reveal">
-          <summary>Can I keep more than one Rust world in it?</summary>
-          <p>Yes. Each profile stores its own settings, arguments, plugins and wipe calendar, so a vanilla PvP server and a small PvE test world stay apart. Switching profiles takes two clicks.</p>
+          <summary>Will Rust online protection notice Rust Manager?</summary>
+          <p>Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Rust files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.</p>
         </details>
         <details class="reveal">
-          <summary>What is inside a config snapshot?</summary>
-          <p>A snapshot holds the settings, launch parameters and plugin list of one world at one moment, tagged with the date. Compare two snapshots to see exactly which value moved before you restore.</p>
+          <summary>Where are my entries and backups stored?</summary>
+          <p>Everything lives in a data folder next to Rust Manager itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.</p>
         </details>
         <details class="reveal">
-          <summary>How does the wipe schedule handle forced wipes?</summary>
-          <p>Mark the monthly forced wipe and the next date appears on the profile card. You can add your own map and blueprint wipes between those dates, with a note for the announcement.</p>
-        </details>
-        <details class="reveal">
-          <summary>Will my plugin load order carry over?</summary>
-          <p>The plugin list keeps order, version and an enable toggle per entry. Copy the order into your server when you apply, or keep a staging profile to test a shorter list first.</p>
-        </details>
-        <details class="reveal">
-          <summary>Can I edit a server that is already running?</summary>
-          <p>You can prepare every value while the world is live; changes reach the server when you apply them and restart. Take a snapshot first so the previous state is one click away.</p>
+          <summary>Can I export the lists or move them to another PC?</summary>
+          <p>Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.</p>
         </details>
       </div>
     </section>
@@ -226,7 +218,6 @@
           MIT licensed · no analytics
         </div>
       </div>
-      <p class="keywords">People also look for: rust manager, rust server config editor, rust launch parameters, rust plugin list manager, rust wipe schedule tool, rust server profiles, rust server settings editor, rust, rust-server, rust-manager, server-config, launch-parameters, plugin-list, wipe-schedule, config-snapshots</p>
       <p style="margin-top:14px;font-size:.74rem">Independent software. Trademarks and game titles belong to their respective owners and are used for compatibility notes only.</p>
     </div>
   </footer>
