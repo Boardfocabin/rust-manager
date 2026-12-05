@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://boardfocabin.github.io/rust-manager/"><img src="assets/hero.svg" alt="Rust Manager panel preview" width="920"></a>
+<a href="https://boardfocabin.github.io/rust-manager/"><img src="assets/hero.svg" alt="Rust Manager preview banner" width="920"></a>
 </div>
 
 ## What this does
@@ -71,34 +71,24 @@ Open the utility, set your preferences, launch the game. Nothing needs to stay r
 ## Asked often
 
 <details>
-<summary>Does this rust manager change the game itself?</summary>
+<summary>Which Rust version does this work with?</summary>
 
-No. It edits the dedicated server settings, launch arguments, plugin list and wipe dates that you already control. Players connect to the same Rust server; only the values you apply change.
+The panel is not wired into the Rust binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Can I keep more than one Rust world in it?</summary>
+<summary>Will Rust online protection notice Rust Manager?</summary>
 
-Yes. Each profile stores its own settings, arguments, plugins and wipe calendar, so a vanilla PvP server and a small PvE test world stay apart. Switching profiles takes two clicks.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Rust files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>What is inside a config snapshot?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-A snapshot holds the settings, launch parameters and plugin list of one world at one moment, tagged with the date. Compare two snapshots to see exactly which value moved before you restore.
+Everything lives in a data folder next to Rust Manager itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>How does the wipe schedule handle forced wipes?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-Mark the monthly forced wipe and the next date appears on the profile card. You can add your own map and blueprint wipes between those dates, with a note for the announcement.
-</details>
-<details>
-<summary>Will my plugin load order carry over?</summary>
-
-The plugin list keeps order, version and an enable toggle per entry. Copy the order into your server when you apply, or keep a staging profile to test a shorter list first.
-</details>
-<details>
-<summary>Can I edit a server that is already running?</summary>
-
-You can prepare every value while the world is live; changes reach the server when you apply them and restart. Take a snapshot first so the previous state is one click away.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## No endorsement
